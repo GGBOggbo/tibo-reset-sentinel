@@ -740,6 +740,16 @@
       "tweetUrl": "https://x.com/thsottiaux/status/2125853628250599730",
       "verified": true,
       "source": "tibo-public-api"
+    },
+    {
+      "id": "2127987172976529572",
+      "type": "reset",
+      "title": "第 75 次重置（常规）",
+      "summary": "Took a while longer to propagate, but all done. Tomorrow, we reset again. Will just say that it will by by EOD and not a",
+      "announcedAt": "2026-12-02T04:44:12.000Z",
+      "tweetUrl": "https://x.com/thsottiaux/status/2127987172976529572",
+      "verified": true,
+      "source": "tibo-public-api"
     }
   ]
 }
