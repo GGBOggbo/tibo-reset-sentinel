@@ -750,6 +750,16 @@
       "tweetUrl": "https://x.com/thsottiaux/status/2127987172976529572",
       "verified": true,
       "source": "tibo-public-api"
+    },
+    {
+      "id": "2128395632465576043",
+      "type": "reset",
+      "title": "第 76 次重置（常规）",
+      "summary": "My dot just confirmed that the reset is done",
+      "announcedAt": "2026-12-03T07:47:17.000Z",
+      "tweetUrl": "https://x.com/thsottiaux/status/2128395632465576043",
+      "verified": true,
+      "source": "tibo-public-api"
     }
   ]
 }
