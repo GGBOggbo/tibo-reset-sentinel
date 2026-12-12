@@ -760,6 +760,16 @@
       "tweetUrl": "https://x.com/thsottiaux/status/2128395632465576043",
       "verified": true,
       "source": "tibo-public-api"
+    },
+    {
+      "id": "2131602423676641488",
+      "type": "reset",
+      "title": "第 77 次重置（常规）",
+      "summary": "Happy GPT-6.3 Astra day. Reset landed. https://t.co/OX5wriCWkq https://t.co/ShlqcmZSAj",
+      "announcedAt": "2026-12-12T04:09:55.000Z",
+      "tweetUrl": "https://x.com/thsottiaux/status/2131602423676641488",
+      "verified": true,
+      "source": "tibo-public-api"
     }
   ]
 }
