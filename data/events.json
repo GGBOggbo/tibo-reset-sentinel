@@ -770,6 +770,16 @@
       "tweetUrl": "https://x.com/thsottiaux/status/2131602423676641488",
       "verified": true,
       "source": "tibo-public-api"
+    },
+    {
+      "id": "2134413765903069224",
+      "type": "reset",
+      "title": "第 78 次重置（常规）",
+      "summary": "Back to 100%. What will you do this weekend? https://t.co/gjEoQM5ZWq",
+      "announcedAt": "2026-12-19T22:21:11.000Z",
+      "tweetUrl": "https://x.com/thsottiaux/status/2134413765903069224",
+      "verified": true,
+      "source": "tibo-public-api"
     }
   ]
 }
