@@ -780,6 +780,16 @@
       "tweetUrl": "https://x.com/thsottiaux/status/2134413765903069224",
       "verified": true,
       "source": "tibo-public-api"
+    },
+    {
+      "id": "2136595292728484104",
+      "type": "reset",
+      "title": "第 79 次重置（常规）",
+      "summary": "Mostly propagated. Second reset landing tomorrow by 4pm PST. Enjoy the holidays. https://t.co/eERjrvivMD",
+      "announcedAt": "2026-12-25T22:49:48.000Z",
+      "tweetUrl": "https://x.com/thsottiaux/status/2136595292728484104",
+      "verified": true,
+      "source": "tibo-public-api"
     }
   ]
 }
