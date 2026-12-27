@@ -790,6 +790,16 @@
       "tweetUrl": "https://x.com/thsottiaux/status/2136595292728484104",
       "verified": true,
       "source": "tibo-public-api"
+    },
+    {
+      "id": "2136995593327456383",
+      "type": "reset",
+      "title": "第 80 次重置（常规）",
+      "summary": "@YvonneL_YL Was stuck, got through",
+      "announcedAt": "2026-12-27T01:20:27.000Z",
+      "tweetUrl": "https://x.com/thsottiaux/status/2136995593327456383",
+      "verified": true,
+      "source": "tibo-public-api"
     }
   ]
 }
