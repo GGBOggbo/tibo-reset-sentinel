@@ -800,6 +800,16 @@
       "tweetUrl": "https://x.com/thsottiaux/status/2136995593327456383",
       "verified": true,
       "source": "tibo-public-api"
+    },
+    {
+      "id": "2137338978378641753",
+      "type": "reset",
+      "title": "第 81 次重置（常规）",
+      "summary": "At 4pm PST today, something was pressed. It takes 10-15 minutes for the world to notice.",
+      "announcedAt": "2026-12-28T00:04:56.000Z",
+      "tweetUrl": "https://x.com/thsottiaux/status/2137338978378641753",
+      "verified": true,
+      "source": "tibo-public-api"
     }
   ]
 }
