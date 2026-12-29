@@ -810,6 +810,16 @@
       "tweetUrl": "https://x.com/thsottiaux/status/2137338978378641753",
       "verified": true,
       "source": "tibo-public-api"
+    },
+    {
+      "id": "observed-2137685978311720999",
+      "type": "reset",
+      "title": "第 82 次重置（常规）",
+      "summary": "Codex usage limits have been reset. Check your limits.",
+      "announcedAt": "2026-12-29T00:00:00.000Z",
+      "tweetUrl": "https://x.com/thsottiaux/status/2137685978311720999",
+      "verified": true,
+      "source": "tibo-public-api"
     }
   ]
 }
