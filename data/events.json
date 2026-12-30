@@ -820,6 +820,16 @@
       "tweetUrl": "https://x.com/thsottiaux/status/2137685978311720999",
       "verified": true,
       "source": "tibo-public-api"
+    },
+    {
+      "id": "2138086935554113935",
+      "type": "reset",
+      "title": "第 83 次重置（常规）",
+      "summary": "OK. We're going, will be propagated by 6pm PST. Last one for a bit, make it count and happy holidays to you all. https:/",
+      "announcedAt": "2026-12-30T01:37:03.000Z",
+      "tweetUrl": "https://x.com/thsottiaux/status/2138086935554113935",
+      "verified": true,
+      "source": "tibo-public-api"
     }
   ]
 }
