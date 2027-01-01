@@ -830,6 +830,16 @@
       "tweetUrl": "https://x.com/thsottiaux/status/2138086935554113935",
       "verified": true,
       "source": "tibo-public-api"
+    },
+    {
+      "id": "2138805081932001443",
+      "type": "reset",
+      "title": "第 84 次重置（常规）",
+      "summary": "Happy new year to everyone in Europe and Asia. And soon to the rest of the world. Here is to an amazing 2027 ahead of us",
+      "announcedAt": "2027-01-01T01:10:43.000Z",
+      "tweetUrl": "https://x.com/thsottiaux/status/2138805081932001443",
+      "verified": true,
+      "source": "tibo-public-api"
     }
   ]
 }
